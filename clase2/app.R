@@ -91,6 +91,8 @@ cuerpo <- switch(
 )
 
 ui <- fluidPage(
+  img(src = "umad.png", height = 20),
+  
   theme = tema_curso,
 
   titlePanel(TITULO),
@@ -100,6 +102,8 @@ ui <- fluidPage(
   p("Datos de la Elección Nacional 2024, Uruguay (Corte Electoral)."),
 
   cuerpo
+  
+  
 )
 
 

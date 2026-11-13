@@ -31,7 +31,7 @@ ESTILO_PESTANAS <- "pills"
 
 # Formato de la tabla
 TABLA_RAYADA  <- TRUE     # filas alternadas con fondo gris
-TABLA_BORDES  <- FALSE    # líneas alrededor de cada celda
+TABLA_BORDES  <- TRUE    # líneas alrededor de cada celda
 TABLA_ESPACIO <- "s"      # separación entre filas, "xs", "s", "m" o "l"
 
 # Fin de la ZONA DE PRUEBAS ==============================
